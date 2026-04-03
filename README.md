@@ -23,7 +23,7 @@
 
 ## Architecture & Design
 
-This projcet follows aa **Layered architecture** to separation concers:
+This projcet follows aa **Layered Architecture** to separation concers:
 
 Presentation (UI)
 	↓
