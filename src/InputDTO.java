@@ -5,7 +5,6 @@ public class InputDTO {
 	private final char operator;
 	private final double number2;
 	public InputDTO(double number1, char operator, double number2) {
-		super();
 		this.number1 = number1;
 		this.operator = operator;
 		this.number2 = number2;

@@ -9,7 +9,7 @@ public class Presentation {
 	}
 	InputDTO askUser() {
 		System.out.println("Enter the number.");
-		double number1 = Integer.parseInt(sc.nextLine());
+		double number1 = Double.parseDouble(sc.nextLine());
 		char operator;
 		while(true) {
 			System.out.println("Select Operator");
